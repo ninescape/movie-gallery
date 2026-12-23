@@ -1,5 +1,16 @@
 [
   {
+    "judul": "Iron Man 3",
+    "tahun": 2013,
+    "rating": 4,
+    "ditonton": "2026-12-23",
+    "ulasan": "Tony Stark justru paling menarik saat tanpa zirahnya. Aksinya seru, humornya pas, walau kejutan ceritanya bisa bikin pro-kontra.",
+    "poster": "posters/iron-man-3.jpg",
+    "warna": "#b3261e",
+    "genre": "Aksi",
+    "sinopsis": "Setelah hidupnya diguncang serangan Mandarin, Tony Stark harus bangkit dengan mengandalkan kecerdikannya."
+  },
+  {
     "judul": "Avatar",
     "tahun": 2009,
     "rating": 4.5,
