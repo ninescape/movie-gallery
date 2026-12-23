@@ -32,8 +32,15 @@ a:focus-visible{outline:2px solid var(--gading);outline-offset:4px}
 #tentang{min-height:60vh}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}a{transition:none}}
 </style>
+<style>
+body{background:var(--latar)}
+.dinding{position:fixed;inset:-24px;z-index:-2;overflow:hidden;display:grid;grid-template-columns:repeat(auto-fill,minmax(clamp(100px,14vw,180px),1fr));align-content:start;gap:8px;filter:blur(5px) brightness(.55)}
+.dinding div{aspect-ratio:2/3;background:center/cover}
+.tirai{position:fixed;inset:0;z-index:-1;background:radial-gradient(70% 70% at 50% 45%,#10141df2,#10141da6)}
+</style>
 </head>
 <body>
+<div class="dinding" id="dinding" aria-hidden="true"></div><div class="tirai" aria-hidden="true"></div>
 <main>
   <section>
     <p>Selamat datang</p>
@@ -56,14 +63,31 @@ a:focus-visible{outline:2px solid var(--gading);outline-offset:4px}
 <script>
 fetch('films.json', {cache: 'no-cache'})
   .then(r => r.json())
-  .then(films => films
+  .then(films => {
+    const petak = films.map(f => new Promise(ok => {
+      const i = new Image();
+      i.onload = () => ok(f.poster);
+      i.onerror = () => ok(null);
+      i.src = f.poster;
+    }));
+    Promise.all(petak).then(daftar => {
+      const ada = daftar.filter(Boolean);
+      for (let n = 0; ada.length && n < 90; n++) {
+        const d = document.createElement('div');
+        const baris = Math.floor(n / ada.length);
+        d.style.backgroundImage = `url("${ada[(n + baris) % ada.length]}")`;
+        document.getElementById('dinding').append(d);
+      }
+    });
+    films
     .filter(f => ['Iron Man', 'Iron Man 3', 'Captain America: The First Avenger'].includes(f.judul))
     .forEach(f => {
       const img = new Image();
       img.src = f.poster;
       img.alt = 'Poster ' + f.judul;
       document.getElementById('deret').append(img);
-    }));
+    });
+  });
 </script>
 </body>
 </html>
