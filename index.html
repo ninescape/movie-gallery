@@ -3,190 +3,80 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Layar Saya</title>
-<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;700;800&display=swap" rel="stylesheet">
+<title>Bagas · Catatan Film</title>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Jost:wght@300;400&display=swap" rel="stylesheet">
 <style>
-:root{--a:#ff8a5b}
+:root{--latar:#10141d;--gading:#eee6d4;--emas:#bda170;--redup:#b9b4a8}
 *{box-sizing:border-box}
-body{margin:0;background:#17101f;color:#eef0f5;font:15px/1.6 Manrope,system-ui,sans-serif}
-header{position:absolute;z-index:1;width:100%;display:flex;justify-content:space-between;gap:16px;padding:18px 4%}
-header b{font-size:1.4rem;font-weight:800;color:var(--a)}
-input{font:inherit;color:inherit;background:#000a;border:1px solid #fff4;border-radius:6px;padding:6px 12px;width:min(260px,55%)}
-.banner{min-height:68vh;display:flex;align-items:flex-end;padding:100px 4% 40px;position:relative;isolation:isolate;background:var(--w)}
-.banner img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 20%;z-index:-2}
-.banner::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(0deg,#17101f,#17101f66 60%,#17101f33),linear-gradient(90deg,color-mix(in srgb,var(--w) 75%,transparent),transparent 75%)}
-.banner>div{max-width:560px}
-h1{font-size:clamp(2.2rem,7vw,4.2rem);line-height:1.05;margin:0 0 10px}
-h2{font-size:1.15rem;margin:28px 4% 0}
-button{font:inherit;cursor:pointer;border:0;border-radius:6px;background:var(--a);color:#17101f;font-weight:700;padding:9px 22px}
-.rak{display:flex;gap:12px;overflow-x:auto;padding:14px 4%}
-.rak.semua{flex-wrap:wrap}
-.kartu{flex:0 0 clamp(150px,22vw,240px);aspect-ratio:2/3;padding:0;position:relative;overflow:hidden;background:var(--w);color:#fff;transition:transform .2s}
-.kartu img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
-.kartu span{position:absolute;inset:auto 0 0;padding:12px;font-weight:800;font-size:1.1rem;line-height:1.2}
-.kartu:hover{transform:scale(1.05)}
-:focus-visible{outline:3px solid var(--a);outline-offset:-3px}
-dialog{width:min(680px,94%);max-height:90vh;padding:0;border:0;border-radius:12px;background:#221829;color:inherit}
-dialog::backdrop{background:#000c}
-dialog .banner{min-height:320px;padding:24px}
-dialog h1{font-size:2rem}
-dialog .banner::after{background:linear-gradient(0deg,#221829,transparent)}
-.info{padding:4px 24px 24px}
-.info h3{margin:18px 0 4px;font-size:1rem;color:var(--a)}
-h2{border-left:4px solid var(--a);padding-left:10px}
-.info p{margin:0}
-.bintang{color:#ffc857}
-@media(prefers-reduced-motion:reduce){.kartu{transition:none}.kartu:hover{transform:none}}
+html{scroll-behavior:smooth}
+body{margin:0;color:var(--gading);font:300 1.05rem/1.8 Jost,system-ui,sans-serif;background:radial-gradient(120% 80% at 50% 0,#232c40,var(--latar) 70%) fixed var(--latar)}
+body::before{content:"";position:fixed;inset:14px;border:1px solid #bda17066;outline:1px solid #bda17033;outline-offset:-7px;pointer-events:none}
+main{max-width:720px;margin:auto;padding:0 40px}
+section{min-height:100vh;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;padding:72px 0}
+h1,h2{font-family:'Cormorant Garamond',Georgia,serif;font-weight:500;line-height:1.1;margin:0}
+h1{font-size:clamp(3rem,11vw,5.6rem)}
+h1 em{color:var(--emas)}
+h2{font-size:2.4rem}
+.garis{display:flex;align-items:center;gap:12px;margin:22px 0;width:min(240px,70%)}
+.garis::before,.garis::after{content:"";flex:1;height:1px;background:var(--emas)}
+.garis i{width:7px;height:7px;background:var(--emas);rotate:45deg}
+p{max-width:28em;margin:0;color:var(--redup)}
+nav{display:flex;flex-wrap:wrap;justify-content:center;gap:14px;margin-top:34px}
+a{color:var(--gading);text-decoration:none;border:1px solid var(--emas);padding:10px 28px;transition:background .25s,color .25s}
+a:hover,a.utama{background:var(--emas);color:var(--latar)}
+a.utama:hover{background:var(--gading)}
+a:focus-visible{outline:2px solid var(--gading);outline-offset:4px}
+.sosial{margin-top:28px;font-size:.95rem;color:#928e85}
+#tentang{min-height:60vh}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}a{transition:none}}
 </style>
 <style>
-header{position:fixed;top:0;left:0;z-index:2;transition:background .3s}
-header.gelap{background:#17101ff2}
-h2{scroll-margin-top:80px}
-#utama{overflow:hidden}
-.kartu:hover{box-shadow:0 0 18px var(--a)}
-.geser{position:relative}
-.panah{display:none;position:absolute;top:14px;bottom:14px;width:42px;padding:0;background:#17101fd9;color:#fff;font-size:1.8rem;opacity:0;transition:opacity .2s}
-.kiri{left:0}.kanan{right:0}
-@media(hover:hover){.geser.bisa .panah{display:block}.geser:hover .panah,.panah:focus-visible{opacity:1}}
-dialog[open]{animation:muncul .3s ease-out}
-@keyframes muncul{from{opacity:0;transform:translateY(24px) scale(.96)}}
-@media(prefers-reduced-motion:reduce){dialog[open]{animation:none}header,.panah{transition:none}}
-</style>
-<style>
-#utama{min-height:min(68vh,max(56vw,460px))}
+body{background:var(--latar)}
+.dinding{position:fixed;inset:-24px;z-index:-2;overflow:hidden;display:grid;grid-template-columns:repeat(auto-fill,minmax(clamp(100px,14vw,180px),1fr));align-content:start;gap:8px;filter:blur(5px) brightness(.55)}
+.dinding div{aspect-ratio:2/3;background:center/cover}
+.tirai{position:fixed;inset:0;z-index:-1;background:radial-gradient(70% 70% at 50% 45%,#10141df2,#10141da6)}
 </style>
 </head>
 <body>
-<header><b>Layar Saya</b><input id="cari" type="search" placeholder="Cari film" aria-label="Cari film"></header>
-<section id="utama" class="banner"><div>Memuat…</div></section>
-<main id="daftar"></main>
-<dialog id="detail"></dialog>
+<div class="dinding" id="dinding" aria-hidden="true"></div><div class="tirai" aria-hidden="true"></div>
+<main>
+  <section>
+    <p>Selamat datang</p>
+    <h1>Halo, saya <em>Bagas</em></h1>
+    <div class="garis" aria-hidden="true"><i></i></div>
+    <p>Di sini saya mencatat film yang sudah saya tonton, beserta kesan setelah menontonnya.</p>
+    <nav>
+      <a class="utama" href="library.html">Masuk ke library</a>
+      <a href="#tentang">Tentang saya</a>
+    </nav>
+    <p class="sosial">Instagram dan TikTok segera menyusul</p>
+  </section>
+  <section id="tentang">
+    <h2>Tentang saya</h2>
+    <div class="garis" aria-hidden="true"><i></i></div>
+    <p>Saya Bagas. Situs ini catatan pribadi saya soal film: apa yang sudah ditonton, mana yang berkesan, dan kenapa.</p>
+  </section>
+</main>
 <script>
-const $ = s => document.querySelector(s);
-let films = [];
-const el = (tag, cls, ...isi) => {
-  const e = document.createElement(tag);
-  if (cls) e.className = cls;
-  e.append(...isi);
-  return e;
-};
-const aksen = (node, f) => node.style.setProperty('--a', `color-mix(in srgb, ${f.warna || '#ff8a5b'} 50%, white)`);
-const gambar = src => {
-  const i = el('img');
-  i.alt = '';
-  i.onerror = () => i.remove();
-  i.src = src;
-  return i;
-};
-const bintang = r => '★'.repeat(Math.floor(r)) + (r % 1 ? '½' : '');
-const tanggal = d => new Date(d + 'T00:00').toLocaleDateString('id-ID', {day:'numeric', month:'long', year:'numeric'});
-const meta = f => el('p', '', el('span', 'bintang', bintang(f.rating)), `  ${f.tahun}  ${f.genre || ''}`);
-
-function banner(node, f, ...tambahan) {
-  node.style.setProperty('--w', f.warna || '#333a4d');
-  node.replaceChildren(el('div', '', el('h1', '', f.judul), meta(f), ...tambahan));
-  if (f.latar || f.poster) node.prepend(gambar(f.latar || f.poster));
-}
-
-const namaRak = () => [...new Set(films.map(f => f.koleksi).filter(Boolean))].sort();
-
-function lihatKoleksi(nama) {
-  $('#detail').close();
-  $('#cari').value = '';
-  $('#cari').oninput();
-  [...document.querySelectorAll('h2')].find(h => h.textContent === nama)?.scrollIntoView({behavior:'smooth'});
-}
-
-function buka(f) {
-  const atas = el('div', 'banner');
-  banner(atas, f);
-  aksen($('#detail'), f);
-  const tutup = el('button', '', 'Tutup');
-  tutup.onclick = () => $('#detail').close();
-  const koleksi = [];
-  if (f.koleksi) {
-    const b = el('button', '', f.koleksi);
-    b.onclick = () => lihatKoleksi(f.koleksi);
-    koleksi.push(el('h3', '', 'Koleksi'), el('p', '', b));
-  }
-  $('#detail').replaceChildren(atas, el('div', 'info', ...koleksi,
-    el('h3', '', 'Sinopsis'), el('p', '', f.sinopsis || 'Belum ada sinopsis.'),
-    el('h3', '', 'Review saya'), el('p', '', f.ulasan || 'Belum ada review.'),
-    el('h3', '', 'Ditonton'), el('p', '', tanggal(f.ditonton)), el('p', '', tutup)));
-  $('#detail').showModal();
-}
-
-function kartu(f) {
-  const k = el('button', 'kartu', el('span', '', f.judul));
-  k.title = f.judul;
-  aksen(k, f);
-  k.style.setProperty('--w', f.warna || '#333a4d');
-  if (f.poster) k.append(gambar(f.poster));
-  k.onclick = () => buka(f);
-  return k;
-}
-
-const tenang = matchMedia('(prefers-reduced-motion: reduce)').matches;
-const amati = new IntersectionObserver(es => es.forEach(e => {
-  if (!e.isIntersecting) return;
-  amati.unobserve(e.target);
-  e.target.animate([{opacity:0, transform:'translateY(32px)'}, {opacity:1, transform:'none'}], {duration:550, easing:'ease-out'});
-}));
-
-function rak(judul, isi, cls = '') {
-  const baris = el('div', 'rak ' + cls, ...isi.map(kartu));
-  const bungkus = el('div', 'geser', baris);
-  if (!cls) {
-    for (const [sisi, arah, simbol] of [['kiri', -1, '‹'], ['kanan', 1, '›']]) {
-      const b = el('button', 'panah ' + sisi, simbol);
-      b.setAttribute('aria-label', 'Geser ke ' + sisi);
-      b.onclick = () => baris.scrollBy({left: arah * baris.clientWidth * .8, behavior: tenang ? 'auto' : 'smooth'});
-      bungkus.append(b);
-    }
-    new ResizeObserver(() => bungkus.classList.toggle('bisa', baris.scrollWidth > baris.clientWidth)).observe(baris);
-  }
-  const h = el('h2', '', judul);
-  if (!tenang && !$('#cari').value) { amati.observe(h); amati.observe(bungkus); }
-  return [h, bungkus];
-}
-
-function tampilkan() {
-  const q = $('#cari').value.toLowerCase();
-  const baru = [...films].sort((a, b) => b.ditonton.localeCompare(a.ditonton));
-  if (q) {
-    const hasil = baru.filter(f => f.judul.toLowerCase().includes(q));
-    $('#daftar').replaceChildren(...rak(hasil.length ? 'Hasil pencarian' : 'Film tidak ditemukan', hasil, 'semua'));
-  } else {
-    $('#daftar').replaceChildren(
-      ...rak('Terakhir ditonton', baru),
-      ...namaRak().flatMap(n => rak(n, films.filter(f => f.koleksi === n).sort((a, b) => a.tahun - b.tahun))),
-      ...rak('Rating tertinggi', [...films].sort((a, b) => b.rating - a.rating)),
-      ...rak('Semua film', [...films].sort((a, b) => a.judul.localeCompare(b.judul)), 'semua'));
-  }
-}
-
 fetch('films.json', {cache: 'no-cache'})
   .then(r => r.json())
-  .then(data => {
-    films = data;
-    const f = [...films].sort((a, b) => b.ditonton.localeCompare(a.ditonton))[0];
-    const tombol = el('button', '', 'Lihat review');
-    tombol.onclick = () => buka(f);
-    aksen(document.body, f);
-    banner($('#utama'), f, tombol);
-    tampilkan();
-  })
-  .catch(() => $('#utama').textContent = 'Daftar film gagal dimuat. Periksa format films.json.');
-
-$('#cari').oninput = () => { $('#utama').hidden = !!$('#cari').value; $('#daftar').style.paddingTop = $('#cari').value ? '70px' : '0'; tampilkan(); };
-$('#detail').onclick = e => { if (e.target === $('#detail')) $('#detail').close(); };
-
-addEventListener('scroll', () => {
-  $('header').classList.toggle('gelap', scrollY > 40);
-  const img = $('#utama img');
-  if (img && !tenang) img.style.transform = `translateY(${Math.min(scrollY, 700) * .3}px)`;
-}, {passive: true});
+  .then(films => {
+    const petak = films.map(f => new Promise(ok => {
+      const i = new Image();
+      i.onload = () => ok(f.poster);
+      i.onerror = () => ok(null);
+      i.src = f.poster;
+    }));
+    Promise.all(petak).then(daftar => {
+      const ada = daftar.filter(Boolean);
+      for (let n = 0; ada.length && n < 90; n++) {
+        const d = document.createElement('div');
+        const baris = Math.floor(n / ada.length);
+        d.style.backgroundImage = `url("${ada[(n + baris) % ada.length]}")`;
+        document.getElementById('dinding').append(d);
+      }
+    });
+  });
 </script>
-<style>.banner[hidden]{display:none}</style>
 </body>
 </html>
