@@ -175,7 +175,7 @@ function geserBanner() {
     aksen(s, f);
     return s;
   }));
-  let i = 0, diam = false;
+  let i = 0, jeda = 0;
   const ke = n => lintasan.scrollTo({left: (n + daftar.length) % daftar.length * lintasan.clientWidth, behavior: tenang ? 'auto' : 'smooth'});
   const tombol = (kelas, isi, label, aksi) => {
     const b = el('button', kelas, isi);
@@ -196,10 +196,9 @@ function geserBanner() {
   lintasan.onscroll = tandai;
   const utama = $('#utama');
   utama.replaceChildren(lintasan, kiri, kanan, el('div', 'titik', ...titik));
-  utama.onpointerenter = utama.onpointerdown = utama.onfocusin = () => diam = true;
-  utama.onpointerleave = utama.onfocusout = () => diam = false;
+  utama.onpointerdown = utama.onkeydown = utama.onwheel = () => jeda = Date.now() + 8000;
   tandai();
-  if (!tenang) setInterval(() => { if (!diam && !document.hidden && !utama.hidden && !$('#detail').open) ke(i + 1); }, 5000);
+  if (!tenang) setInterval(() => { if (Date.now() > jeda && !document.hidden && !utama.hidden && !$('#detail').open) ke(i + 1); }, 5000);
 }
 
 function tampilkan() {
