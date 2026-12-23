@@ -70,6 +70,19 @@ dialog[open]{animation:muncul .3s ease-out}
 .titik button[aria-current=true]{background:var(--a)}
 @media(max-width:520px){.slide{padding:80px 44px 48px}.arah{width:30px}}
 </style>
+<style>
+#detail{width:min(960px,94vw);max-width:94vw;max-height:92vh;overflow:auto}
+#detail[open]{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,3fr)}
+#detail .sampul{display:block;width:100%;height:auto;max-height:92vh;object-fit:contain;align-self:start;position:sticky;top:0}
+#detail .info{padding:32px;font-size:1.1rem}
+#detail h1{font-size:2.3rem;line-height:1.15;margin:0 0 8px}
+@media(max-width:640px){
+  #detail[open]{display:block}
+  #detail .sampul{position:static;width:70%;max-height:none;margin:20px auto 0;border-radius:8px}
+  #detail .info{padding:20px;font-size:1rem}
+  #detail h1{font-size:1.7rem}
+}
+</style>
 </head>
 <body>
 <header><a href="index.html" style="color:var(--a);text-decoration:none;font-weight:800;white-space:nowrap">← Beranda</a><input id="cari" type="search" placeholder="Cari film" aria-label="Cari film"></header>
@@ -113,8 +126,9 @@ function lihatKoleksi(nama) {
 }
 
 function buka(f) {
-  const atas = el('div', 'banner');
-  banner(atas, f);
+  const atas = gambar(f.poster);
+  atas.className = 'sampul';
+  atas.alt = 'Poster ' + f.judul;
   aksen($('#detail'), f);
   const tutup = el('button', '', 'Tutup');
   tutup.onclick = () => $('#detail').close();
@@ -124,7 +138,7 @@ function buka(f) {
     b.onclick = () => lihatKoleksi(f.koleksi);
     koleksi.push(el('h3', '', 'Koleksi'), el('p', '', b));
   }
-  $('#detail').replaceChildren(atas, el('div', 'info', ...koleksi,
+  $('#detail').replaceChildren(atas, el('div', 'info', el('h1', '', f.judul), meta(f), ...koleksi,
     el('h3', '', 'Sinopsis'), el('p', '', f.sinopsis || 'Belum ada sinopsis.'),
     el('h3', '', 'Review saya'), el('p', '', f.ulasan || 'Belum ada review.'),
     el('h3', '', 'Ditonton'), el('p', '', tanggal(f.ditonton)), el('p', '', tutup)));
@@ -225,7 +239,10 @@ fetch('films.json', {cache: 'no-cache'})
   .catch(() => $('#utama').textContent = 'Daftar film gagal dimuat. Periksa format films.json.');
 
 $('#cari').oninput = () => { $('#utama').hidden = !!$('#cari').value; $('#daftar').style.paddingTop = $('#cari').value ? '70px' : '0'; tampilkan(); };
-$('#detail').onclick = e => { if (e.target === $('#detail')) $('#detail').close(); };
+$('#detail').onclick = e => {
+  const r = $('#detail').getBoundingClientRect();
+  if (e.target === $('#detail') && (e.clientX < r.left || e.clientX > r.right || e.clientY < r.top || e.clientY > r.bottom)) $('#detail').close();
+};
 
 addEventListener('scroll', () => {
   $('header').classList.toggle('gelap', scrollY > 40);
