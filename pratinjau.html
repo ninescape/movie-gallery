@@ -27,8 +27,6 @@ a:hover,a.utama{background:var(--emas);color:var(--latar)}
 a.utama:hover{background:var(--gading)}
 a:focus-visible{outline:2px solid var(--gading);outline-offset:4px}
 .sosial{margin-top:28px;font-size:.95rem;color:#928e85}
-.deret{display:flex;justify-content:center;gap:clamp(8px,3vw,20px);margin-top:52px;width:100%}
-.deret img{width:clamp(70px,24vw,130px);aspect-ratio:2/3;object-fit:cover;padding:5px;border:1px solid #bda17088}
 #tentang{min-height:60vh}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}a{transition:none}}
 </style>
@@ -52,7 +50,6 @@ body{background:var(--latar)}
       <a href="#tentang">Tentang saya</a>
     </nav>
     <p class="sosial">Instagram dan TikTok segera menyusul</p>
-    <div class="deret" id="deret"></div>
   </section>
   <section id="tentang">
     <h2>Tentang saya</h2>
@@ -78,14 +75,6 @@ fetch('films.json', {cache: 'no-cache'})
         d.style.backgroundImage = `url("${ada[(n + baris) % ada.length]}")`;
         document.getElementById('dinding').append(d);
       }
-    });
-    films
-    .filter(f => ['Iron Man', 'Iron Man 3', 'Captain America: The First Avenger'].includes(f.judul))
-    .forEach(f => {
-      const img = new Image();
-      img.src = f.poster;
-      img.alt = 'Poster ' + f.judul;
-      document.getElementById('deret').append(img);
     });
   });
 </script>
