@@ -58,5 +58,29 @@
     "genre": "Aksi",
     "sinopsis": "Bruce Banner hidup dalam pelarian sambil mencari cara menghilangkan sosok Hulk dari dirinya.",
     "koleksi": "Marvel Cinematic Universe"
+  },
+  {
+    "judul": "Iron Man 2",
+    "tahun": 2010,
+    "rating": 3.5,
+    "ditonton": "2026-12-23",
+    "ulasan": "Tetap menghibur dengan gaya Tony Stark yang khas. Ceritanya agak penuh, tapi aksi di sirkuit balapnya berkesan.",
+    "poster": "posters/iron-man-2.jpg",
+    "warna": "#b4531a",
+    "genre": "Aksi",
+    "sinopsis": "Identitasnya sudah terbongkar, Tony Stark menghadapi tekanan pemerintah, kesehatannya sendiri, dan musuh baru.",
+    "koleksi": "Marvel Cinematic Universe"
+  },
+  {
+    "judul": "The Avengers",
+    "tahun": 2012,
+    "rating": 4.5,
+    "ditonton": "2026-12-23",
+    "ulasan": "Puas melihat para pahlawan akhirnya satu layar. Cekcok mereka sama serunya dengan pertempuran di New York.",
+    "poster": "posters/the-avengers.jpg",
+    "warna": "#14606e",
+    "genre": "Aksi",
+    "sinopsis": "Para pahlawan harus belajar bekerja sama untuk menghentikan Loki dan pasukannya.",
+    "koleksi": "Marvel Cinematic Universe"
   }
 ]
