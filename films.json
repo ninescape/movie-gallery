@@ -67,5 +67,29 @@
     "warna": "#8a4b9e",
     "genre": "Romansa",
     "sinopsis": "Cinta, siswi populer, bertemu Rangga yang penyendiri dan gemar puisi."
+  },
+  {
+    "judul": "Iron Man",
+    "tahun": 2008,
+    "rating": 4.5,
+    "ditonton": "2026-12-23",
+    "ulasan": "Awal yang solid. Proses Tony Stark merakit zirah pertamanya masih jadi bagian favorit, penuh percaya diri dan humor.",
+    "poster": "posters/iron-man.jpg",
+    "warna": "#a51d1d",
+    "genre": "Aksi",
+    "sinopsis": "Setelah disandera, Tony Stark merakit zirah untuk kabur dan mengubah arah hidupnya.",
+    "koleksi": "Marvel Cinematic Universe"
+  },
+  {
+    "judul": "Captain America: The First Avenger",
+    "tahun": 2011,
+    "rating": 4,
+    "ditonton": "2026-12-23",
+    "ulasan": "Nuansa Perang Dunia II-nya enak dinikmati. Steve Rogers mudah disukai karena hatinya sudah pahlawan sebelum badannya.",
+    "poster": "posters/captain-america-the-first-avenger.jpg",
+    "warna": "#1f4e96",
+    "genre": "Aksi",
+    "sinopsis": "Steve Rogers, pemuda bertubuh lemah, menjadi prajurit super untuk melawan Hydra.",
+    "koleksi": "Marvel Cinematic Universe"
   }
 ]
