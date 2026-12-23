@@ -3,58 +3,53 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Halo, saya Bagas</title>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,700&display=swap" rel="stylesheet">
+<title>Bagas · Catatan Film</title>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Jost:wght@300;400&display=swap" rel="stylesheet">
 <style>
+:root{--latar:#10141d;--gading:#eee6d4;--emas:#bda170;--redup:#b9b4a8}
 *{box-sizing:border-box}
-body{margin:0;background:#17101f;color:#f2ecf6;font:1.05rem/1.7 Fraunces,Georgia,serif}
-main{max-width:720px;margin:auto;padding:0 24px}
-section{min-height:100vh;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;padding:48px 0}
-.kipas{display:flex;justify-content:center;margin-bottom:40px;min-height:180px}
-.kipas img{width:clamp(96px,28vw,140px);aspect-ratio:2/3;object-fit:cover;border-radius:8px;border:3px solid #f2ecf6;margin:0 -16px;box-shadow:0 12px 30px #0008;transform:rotate(-9deg) translateY(10px)}
-.kipas img:nth-child(2){transform:none;z-index:1}
-.kipas img:nth-child(3){transform:rotate(9deg) translateY(10px)}
-h1{font-size:clamp(2.6rem,10vw,5rem);line-height:1.05;margin:0 0 20px}
-h1 em{font-style:normal;color:#ff8a5b}
-p{max-width:30em;margin:0;color:#cdc0d8}
-nav{display:flex;flex-wrap:wrap;justify-content:center;gap:12px;margin-top:32px}
-a,.nanti{border:1px solid #ff8a5b;border-radius:99px;padding:10px 24px;color:inherit;text-decoration:none}
-a.utama{background:#ff8a5b;color:#17101f;font-weight:700}
-.nanti{border:1px dashed #6d5a82;color:#a795b8;font-size:.95rem}
-a:focus-visible{outline:3px solid #ffc857;outline-offset:3px}
-h2{font-size:2rem;margin:0 0 16px}
+html{scroll-behavior:smooth}
+body{margin:0;color:var(--gading);font:300 1.05rem/1.8 Jost,system-ui,sans-serif;background:radial-gradient(120% 80% at 50% 0,#232c40,var(--latar) 70%) fixed var(--latar)}
+body::before{content:"";position:fixed;inset:14px;border:1px solid #bda17066;outline:1px solid #bda17033;outline-offset:-7px;pointer-events:none}
+main{max-width:720px;margin:auto;padding:0 40px}
+section{min-height:100vh;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;padding:72px 0}
+h1,h2{font-family:'Cormorant Garamond',Georgia,serif;font-weight:500;line-height:1.1;margin:0}
+h1{font-size:clamp(3rem,11vw,5.6rem)}
+h1 em{color:var(--emas)}
+h2{font-size:2.4rem}
+.garis{display:flex;align-items:center;gap:12px;margin:22px 0;width:min(240px,70%)}
+.garis::before,.garis::after{content:"";flex:1;height:1px;background:var(--emas)}
+.garis i{width:7px;height:7px;background:var(--emas);rotate:45deg}
+p{max-width:28em;margin:0;color:var(--redup)}
+nav{display:flex;flex-wrap:wrap;justify-content:center;gap:14px;margin-top:34px}
+a{color:var(--gading);text-decoration:none;border:1px solid var(--emas);padding:10px 28px;transition:background .25s,color .25s}
+a:hover,a.utama{background:var(--emas);color:var(--latar)}
+a.utama:hover{background:var(--gading)}
+a:focus-visible{outline:2px solid var(--gading);outline-offset:4px}
+.sosial{margin-top:28px;font-size:.95rem;color:#928e85}
+.deret{display:flex;justify-content:center;gap:clamp(8px,3vw,20px);margin-top:52px;width:100%}
+.deret img{width:clamp(70px,24vw,130px);aspect-ratio:2/3;object-fit:cover;padding:5px;border:1px solid #bda17088}
 #tentang{min-height:60vh}
-</style>
-<style>
-.latar{position:fixed;inset:0;z-index:-1;overflow:hidden;pointer-events:none;background:radial-gradient(90% 60% at 100% 100%,#4a1f5c66,transparent),radial-gradient(70% 50% at 0 85%,#7a2f2a55,transparent)}
-.sorot{position:absolute;top:-10vh;left:50%;width:140vmax;height:125vh;translate:-50% 0;background:conic-gradient(from 150deg at 50% 0,transparent,#ffd9a82e 18deg,#ffd9a80d 27deg,#ffd9a838 36deg,#ffd9a812 46deg,transparent 60deg);mask-image:linear-gradient(#000,transparent 90%);animation:kedip 7s ease-in-out infinite alternate}
-.debu{position:absolute;inset:-200px 0 0;background-image:radial-gradient(1.5px 1.5px at 20px 30px,#ffe9c9aa,transparent),radial-gradient(1px 1px at 130px 90px,#ffe9c988,transparent),radial-gradient(2px 2px at 80px 160px,#ffe9c966,transparent);background-size:200px 200px;mask-image:radial-gradient(60% 70% at 50% 30%,#000,transparent);animation:naik 24s linear infinite}
-.pita{position:absolute;top:0;bottom:0;width:clamp(14px,4vw,40px);opacity:.3;background:#000 repeating-linear-gradient(transparent 0 10px,#f2ecf6 10px 24px,transparent 24px 34px) center/45% 100% no-repeat}
-.pita.kiri{left:0}.pita.kanan{right:0}
-@keyframes kedip{from{opacity:.7}to{opacity:1}}
-@keyframes naik{to{transform:translateY(200px)}}
-main{padding:0 clamp(32px,7vw,56px)}
-@media(prefers-reduced-motion:reduce){.sorot,.debu{animation:none}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}a{transition:none}}
 </style>
 </head>
 <body>
-<div class="latar" aria-hidden="true"><div class="sorot"></div><div class="debu"></div><div class="pita kiri"></div><div class="pita kanan"></div></div>
 <main>
   <section>
-    <div class="kipas" id="kipas"></div>
-    <h1>Halo, saya <em>Bagas.</em></h1>
-    <p>Selamat datang. Di sini saya mencatat film yang sudah saya tonton, beserta kesan setelah menontonnya.</p>
+    <p>Selamat datang</p>
+    <h1>Halo, saya <em>Bagas</em></h1>
+    <div class="garis" aria-hidden="true"><i></i></div>
+    <p>Di sini saya mencatat film yang sudah saya tonton, beserta kesan setelah menontonnya.</p>
     <nav>
-      <a class="utama" href="index.html">Masuk ke library film</a>
+      <a class="utama" href="index.html">Masuk ke library</a>
       <a href="#tentang">Tentang saya</a>
     </nav>
-    <nav aria-label="Media sosial">
-      <span class="nanti">Instagram menyusul</span>
-      <span class="nanti">TikTok menyusul</span>
-    </nav>
+    <p class="sosial">Instagram dan TikTok segera menyusul</p>
+    <div class="deret" id="deret"></div>
   </section>
   <section id="tentang">
     <h2>Tentang saya</h2>
+    <div class="garis" aria-hidden="true"><i></i></div>
     <p>Saya Bagas. Situs ini catatan pribadi saya soal film: apa yang sudah ditonton, mana yang berkesan, dan kenapa.</p>
   </section>
 </main>
@@ -67,7 +62,7 @@ fetch('films.json', {cache: 'no-cache'})
       const img = new Image();
       img.src = f.poster;
       img.alt = 'Poster ' + f.judul;
-      document.getElementById('kipas').append(img);
+      document.getElementById('deret').append(img);
     }));
 </script>
 </body>
