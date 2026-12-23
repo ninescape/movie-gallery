@@ -12,63 +12,6 @@
     "koleksi": "Marvel Cinematic Universe"
   },
   {
-    "judul": "Avatar",
-    "tahun": 2009,
-    "rating": 4.5,
-    "ditonton": "2026-12-22",
-    "ulasan": "Pandora bikin betah. Ceritanya mudah ditebak, tapi dunianya begitu hidup sampai saya tidak keberatan.",
-    "poster": "posters/avatar.jpg",
-    "warna": "#12627f",
-    "genre": "Fiksi ilmiah",
-    "sinopsis": "Seorang mantan marinir masuk ke dunia Pandora lewat tubuh avatar, lalu harus memilih pihak.",
-    "koleksi": "Avatar"
-  },
-  {
-    "judul": "Avatar: The Way of Water",
-    "tahun": 2022,
-    "rating": 4,
-    "ditonton": "2026-12-21",
-    "ulasan": "Lautnya memukau dan kisah keluarga Sully memberi emosi lebih. Durasinya panjang, tapi mata terus dimanjakan.",
-    "poster": "posters/avatar-the-way-of-water.jpg",
-    "warna": "#0b6e6a",
-    "genre": "Fiksi ilmiah",
-    "sinopsis": "Keluarga Sully mengungsi ke klan laut saat ancaman lama kembali.",
-    "koleksi": "Avatar"
-  },
-  {
-    "judul": "Laskar Pelangi",
-    "tahun": 2008,
-    "rating": 4.5,
-    "ditonton": "2026-12-20",
-    "ulasan": "Hangat tanpa banyak menggurui. Semangat Bu Muslimah dan anak-anak Belitung masih terasa setelah filmnya selesai.",
-    "poster": "posters/laskar-pelangi.jpg",
-    "warna": "#1f7a5c",
-    "genre": "Drama",
-    "sinopsis": "Anak-anak Belitung dan guru mereka berjuang menjaga sekolah kecil tetap hidup."
-  },
-  {
-    "judul": "Pengabdi Setan",
-    "tahun": 2017,
-    "rating": 4,
-    "ditonton": "2026-12-05",
-    "ulasan": "Terornya pelan tapi menempel. Rumah yang seharusnya aman justru jadi tempat paling bikin waswas.",
-    "poster": "posters/pengabdi-setan.jpg",
-    "warna": "#7a2433",
-    "genre": "Horor",
-    "sinopsis": "Setelah sang ibu meninggal, sebuah keluarga diteror kejadian ganjil di rumah mereka."
-  },
-  {
-    "judul": "Ada Apa dengan Cinta?",
-    "tahun": 2002,
-    "rating": 3.5,
-    "ditonton": "2026-11-14",
-    "ulasan": "Canggung, manis, dan puitis. Cinta dan Rangga membuat urusan SMA terasa sepenting itu.",
-    "poster": "posters/aadc.jpg",
-    "warna": "#8a4b9e",
-    "genre": "Romansa",
-    "sinopsis": "Cinta, siswi populer, bertemu Rangga yang penyendiri dan gemar puisi."
-  },
-  {
     "judul": "Iron Man",
     "tahun": 2008,
     "rating": 4.5,
