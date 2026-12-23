@@ -95,7 +95,7 @@ const gambar = src => {
 };
 const bintang = r => '★'.repeat(Math.floor(r)) + (r % 1 ? '½' : '');
 const tanggal = d => new Date(d + 'T00:00').toLocaleDateString('id-ID', {day:'numeric', month:'long', year:'numeric'});
-const meta = f => el('p', '', el('span', 'bintang', bintang(f.rating)), `  ${f.tahun}  ${f.genre || ''}`);
+const meta = f => el('p', '', el('span', 'bintang', bintang(f.rating)), `  ${f.tahun} · ${f.jenis || 'Film'} · ${f.genre || ''}`);
 
 function banner(node, f, ...tambahan) {
   node.style.setProperty('--w', f.warna || '#333a4d');

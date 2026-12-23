@@ -94,5 +94,18 @@
     "genre": "Aksi",
     "sinopsis": "Thor harus menghadapi Malekith, yang ingin menenggelamkan semesta dalam kegelapan.",
     "koleksi": "Marvel Cinematic Universe"
+  },
+  {
+    "judul": "Stealing Raden Saleh",
+    "tahun": 2022,
+    "jenis": "Film",
+    "rating": 4,
+    "ditonton": "2026-12-23",
+    "ulasan": "Film perampokan lokal yang seru. Penyusunan rencananya bikin penasaran dan kekompakan timnya asyik diikuti.",
+    "poster": "posters/stealing-raden-saleh.jpg",
+    "warna": "#8a6d2f",
+    "genre": "Aksi, perampokan",
+    "sinopsis": "Sekelompok anak muda merencanakan pencurian lukisan Raden Saleh yang dijaga di Istana Negara.",
+    "koleksi": "Sinema Indonesia"
   }
 ]
