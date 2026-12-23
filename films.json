@@ -107,5 +107,31 @@
     "genre": "Aksi, perampokan",
     "sinopsis": "Sekelompok anak muda merencanakan pencurian lukisan Raden Saleh yang dijaga di Istana Negara.",
     "koleksi": "Sinema Indonesia"
+  },
+  {
+    "judul": "Zootopia",
+    "tahun": 2016,
+    "jenis": "Film",
+    "rating": 4.5,
+    "ditonton": "2026-12-23",
+    "ulasan": "Lucu, hangat, dan pesannya kena tanpa terasa menggurui. Duet Judy dan Nick jadi daya tarik utamanya.",
+    "poster": "posters/zootopia.jpg",
+    "warna": "#2f7d5b",
+    "genre": "Animasi",
+    "sinopsis": "Judy Hopps, kelinci yang baru jadi polisi, bekerja sama dengan rubah cerdik Nick Wilde untuk memecahkan kasus hilangnya warga kota.",
+    "koleksi": "Dunia Animasi"
+  },
+  {
+    "judul": "Zootopia 2",
+    "tahun": 2025,
+    "jenis": "Film",
+    "rating": 4,
+    "ditonton": "2026-12-23",
+    "ulasan": "Seru bertemu Judy dan Nick lagi. Petualangannya ramai, dan dinamika mereka sebagai rekan kerja tetap menyenangkan.",
+    "poster": "posters/zootopia-2.jpg",
+    "warna": "#2a6fb0",
+    "genre": "Animasi",
+    "sinopsis": "Judy dan Nick menelusuri jejak seekor ular misterius yang membuat seluruh kota gempar.",
+    "koleksi": "Dunia Animasi"
   }
 ]
