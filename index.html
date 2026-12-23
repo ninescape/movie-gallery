@@ -39,7 +39,9 @@ body{background:var(--latar)}
 <style>
 .dinding{inset:0;display:block;filter:none}
 .rel{display:flex;height:100%;transition:transform 1.2s ease-in-out}
-.rel div{flex:0 0 100%;aspect-ratio:auto;height:100%;background:center 25%/cover;filter:blur(7px) brightness(.55);transform:scale(1.06);clip-path:inset(3%)}
+.dinding .rel{width:100%;aspect-ratio:auto}
+.dinding .rel div{flex:0 0 100%;aspect-ratio:auto;height:100%;position:relative;overflow:hidden}
+.rel div::before{content:"";position:absolute;inset:-24px;background:var(--g) center 25%/cover;filter:blur(7px) brightness(.55)}
 .tirai{background:radial-gradient(70% 70% at 50% 45%,#10141dd9,#10141d73)}
 </style>
 </head>
@@ -72,7 +74,7 @@ fetch('films.json', {cache: 'no-cache'})
     rel.className = 'rel';
     const petak = f => {
       const d = document.createElement('div');
-      d.style.backgroundImage = `url("${f.poster}")`;
+      d.style.setProperty('--g', `url("${f.poster}")`);
       return d;
     };
     rel.append(...films.map(petak));
