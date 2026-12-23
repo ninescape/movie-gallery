@@ -55,10 +55,25 @@ dialog[open]{animation:muncul .3s ease-out}
 <style>
 #utama{min-height:min(68vh,max(56vw,460px))}
 </style>
+<style>
+#utama{min-height:0;position:relative;overflow:hidden}
+#utama[hidden]{display:none}
+.lintasan{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none}
+.slide{flex:0 0 100%;scroll-snap-align:start;position:relative;overflow:hidden;isolation:isolate;display:flex;align-items:center;justify-content:center;gap:clamp(16px,5vw,56px);padding:90px 56px 56px}
+.slide::before{content:"";position:absolute;inset:-30px;z-index:-1;background:var(--g) center/cover;filter:blur(18px) brightness(.35)}
+.slide>img{width:clamp(120px,30vw,300px);aspect-ratio:2/3;object-fit:cover;border-radius:10px;box-shadow:0 16px 40px #000a}
+.slide>div{max-width:420px;min-width:0}
+.slide h1{font-size:clamp(1.5rem,5vw,3.4rem)}
+.arah{position:absolute;top:50%;translate:0 -50%;width:38px;height:56px;padding:0;background:#0008;color:#fff;font-size:1.7rem}
+.titik{position:absolute;bottom:16px;left:0;right:0;display:flex;justify-content:center;gap:8px}
+.titik button{width:10px;height:10px;padding:0;border-radius:50%;background:#fff5}
+.titik button[aria-current=true]{background:var(--a)}
+@media(max-width:520px){.slide{padding:80px 44px 48px}.arah{width:30px}}
+</style>
 </head>
 <body>
 <header><a href="index.html" style="color:var(--a);text-decoration:none;font-weight:800;white-space:nowrap">← Beranda</a><input id="cari" type="search" placeholder="Cari film" aria-label="Cari film"></header>
-<section id="utama" class="banner"><div>Memuat…</div></section>
+<section id="utama"><div>Memuat…</div></section>
 <main id="daftar"></main>
 <dialog id="detail"></dialog>
 <script>
@@ -150,6 +165,43 @@ function rak(judul, isi, cls = '') {
   return [h, bungkus];
 }
 
+function geserBanner() {
+  const daftar = [...films].sort((a, b) => a.tahun - b.tahun);
+  const lintasan = el('div', 'lintasan', ...daftar.map(f => {
+    const b = el('button', '', 'Lihat review');
+    b.onclick = () => buka(f);
+    const s = el('div', 'slide', gambar(f.poster), el('div', '', el('h1', '', f.judul), meta(f), b));
+    s.style.setProperty('--g', `url("${f.poster}")`);
+    aksen(s, f);
+    return s;
+  }));
+  let i = 0, diam = false;
+  const ke = n => lintasan.scrollTo({left: (n + daftar.length) % daftar.length * lintasan.clientWidth, behavior: tenang ? 'auto' : 'smooth'});
+  const tombol = (kelas, isi, label, aksi) => {
+    const b = el('button', kelas, isi);
+    b.setAttribute('aria-label', label);
+    b.onclick = aksi;
+    return b;
+  };
+  const titik = daftar.map((f, n) => tombol('', '', f.judul, () => ke(n)));
+  const kiri = tombol('arah', '‹', 'Sebelumnya', () => ke(i - 1));
+  const kanan = tombol('arah', '›', 'Berikutnya', () => ke(i + 1));
+  kiri.style.left = '8px';
+  kanan.style.right = '8px';
+  const tandai = () => {
+    i = Math.round(lintasan.scrollLeft / lintasan.clientWidth) || 0;
+    titik.forEach((t, n) => t.setAttribute('aria-current', n === i));
+    aksen(document.body, daftar[i]);
+  };
+  lintasan.onscroll = tandai;
+  const utama = $('#utama');
+  utama.replaceChildren(lintasan, kiri, kanan, el('div', 'titik', ...titik));
+  utama.onpointerenter = utama.onpointerdown = utama.onfocusin = () => diam = true;
+  utama.onpointerleave = utama.onfocusout = () => diam = false;
+  tandai();
+  if (!tenang) setInterval(() => { if (!diam && !document.hidden && !utama.hidden && !$('#detail').open) ke(i + 1); }, 5000);
+}
+
 function tampilkan() {
   const q = $('#cari').value.toLowerCase();
   const baru = [...films].sort((a, b) => b.ditonton.localeCompare(a.ditonton));
@@ -169,11 +221,7 @@ fetch('films.json', {cache: 'no-cache'})
   .then(r => r.json())
   .then(data => {
     films = data;
-    const f = [...films].sort((a, b) => b.ditonton.localeCompare(a.ditonton))[0];
-    const tombol = el('button', '', 'Lihat review');
-    tombol.onclick = () => buka(f);
-    aksen(document.body, f);
-    banner($('#utama'), f, tombol);
+    geserBanner();
     tampilkan();
   })
   .catch(() => $('#utama').textContent = 'Daftar film gagal dimuat. Periksa format films.json.');
@@ -183,8 +231,6 @@ $('#detail').onclick = e => { if (e.target === $('#detail')) $('#detail').close(
 
 addEventListener('scroll', () => {
   $('header').classList.toggle('gelap', scrollY > 40);
-  const img = $('#utama img');
-  if (img && !tenang) img.style.transform = `translateY(${Math.min(scrollY, 700) * .3}px)`;
 }, {passive: true});
 </script>
 <style>.banner[hidden]{display:none}</style>
