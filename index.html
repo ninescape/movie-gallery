@@ -38,6 +38,20 @@ h2{border-left:4px solid var(--a);padding-left:10px}
 .bintang{color:#ffc857}
 @media(prefers-reduced-motion:reduce){.kartu{transition:none}.kartu:hover{transform:none}}
 </style>
+<style>
+header{position:fixed;top:0;left:0;z-index:2;transition:background .3s}
+header.gelap{background:#17101ff2}
+h2{scroll-margin-top:80px}
+#utama{overflow:hidden}
+.kartu:hover{box-shadow:0 0 18px var(--a)}
+.geser{position:relative}
+.panah{display:none;position:absolute;top:14px;bottom:14px;width:42px;padding:0;background:#17101fd9;color:#fff;font-size:1.8rem;opacity:0;transition:opacity .2s}
+.kiri{left:0}.kanan{right:0}
+@media(hover:hover){.geser.bisa .panah{display:block}.geser:hover .panah,.panah:focus-visible{opacity:1}}
+dialog[open]{animation:muncul .3s ease-out}
+@keyframes muncul{from{opacity:0;transform:translateY(24px) scale(.96)}}
+@media(prefers-reduced-motion:reduce){dialog[open]{animation:none}header,.panah{transition:none}}
+</style>
 </head>
 <body>
 <header><b>Layar Saya</b><input id="cari" type="search" placeholder="Cari film" aria-label="Cari film"></header>
@@ -109,7 +123,29 @@ function kartu(f) {
   return k;
 }
 
-const rak = (judul, isi, cls = '') => [el('h2', '', judul), el('div', 'rak ' + cls, ...isi.map(kartu))];
+const tenang = matchMedia('(prefers-reduced-motion: reduce)').matches;
+const amati = new IntersectionObserver(es => es.forEach(e => {
+  if (!e.isIntersecting) return;
+  amati.unobserve(e.target);
+  e.target.animate([{opacity:0, transform:'translateY(32px)'}, {opacity:1, transform:'none'}], {duration:550, easing:'ease-out'});
+}));
+
+function rak(judul, isi, cls = '') {
+  const baris = el('div', 'rak ' + cls, ...isi.map(kartu));
+  const bungkus = el('div', 'geser', baris);
+  if (!cls) {
+    for (const [sisi, arah, simbol] of [['kiri', -1, '‹'], ['kanan', 1, '›']]) {
+      const b = el('button', 'panah ' + sisi, simbol);
+      b.setAttribute('aria-label', 'Geser ke ' + sisi);
+      b.onclick = () => baris.scrollBy({left: arah * baris.clientWidth * .8, behavior: tenang ? 'auto' : 'smooth'});
+      bungkus.append(b);
+    }
+    new ResizeObserver(() => bungkus.classList.toggle('bisa', baris.scrollWidth > baris.clientWidth)).observe(baris);
+  }
+  const h = el('h2', '', judul);
+  if (!tenang && !$('#cari').value) { amati.observe(h); amati.observe(bungkus); }
+  return [h, bungkus];
+}
 
 function tampilkan() {
   const q = $('#cari').value.toLowerCase();
@@ -126,7 +162,7 @@ function tampilkan() {
   }
 }
 
-fetch('films.json')
+fetch('films.json', {cache: 'no-cache'})
   .then(r => r.json())
   .then(data => {
     films = data;
@@ -141,6 +177,12 @@ fetch('films.json')
 
 $('#cari').oninput = () => { $('#utama').hidden = !!$('#cari').value; $('#daftar').style.paddingTop = $('#cari').value ? '70px' : '0'; tampilkan(); };
 $('#detail').onclick = e => { if (e.target === $('#detail')) $('#detail').close(); };
+
+addEventListener('scroll', () => {
+  $('header').classList.toggle('gelap', scrollY > 40);
+  const img = $('#utama img');
+  if (img && !tenang) img.style.transform = `translateY(${Math.min(scrollY, 700) * .3}px)`;
+}, {passive: true});
 </script>
 <style>.banner[hidden]{display:none}</style>
 </body>
