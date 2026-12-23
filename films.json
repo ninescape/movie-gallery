@@ -81,6 +81,18 @@
     "koleksi": "Marvel Cinematic Universe"
   },
   {
+    "judul": "Thor",
+    "tahun": 2011,
+    "rating": 3.5,
+    "ditonton": "2026-12-23",
+    "ulasan": "Perjalanan Thor belajar rendah hati enak diikuti, dan Loki mencuri perhatian sebagai sosok yang rumit.",
+    "poster": "posters/thor.jpg",
+    "warna": "#8e1b22",
+    "genre": "Aksi",
+    "sinopsis": "Thor yang angkuh diusir ke Bumi dan harus membuktikan dirinya layak.",
+    "koleksi": "Marvel Cinematic Universe"
+  },
+  {
     "judul": "Captain America: The First Avenger",
     "tahun": 2011,
     "rating": 4,
@@ -90,6 +102,18 @@
     "warna": "#1f4e96",
     "genre": "Aksi",
     "sinopsis": "Steve Rogers, pemuda bertubuh lemah, menjadi prajurit super untuk melawan Hydra.",
+    "koleksi": "Marvel Cinematic Universe"
+  },
+  {
+    "judul": "The Incredible Hulk",
+    "tahun": 2008,
+    "rating": 3.5,
+    "ditonton": "2026-12-23",
+    "ulasan": "Lebih muram dibanding film MCU lain. Ketegangan Bruce menahan amarahnya menarik, dan aksi Hulk-nya terasa bertenaga.",
+    "poster": "posters/the-incredible-hulk.jpg",
+    "warna": "#3f6b2f",
+    "genre": "Aksi",
+    "sinopsis": "Bruce Banner hidup dalam pelarian sambil mencari cara menghilangkan sosok Hulk dari dirinya.",
     "koleksi": "Marvel Cinematic Universe"
   }
 ]
