@@ -133,5 +133,44 @@
     "genre": "Animasi",
     "sinopsis": "Judy dan Nick menelusuri jejak seekor ular misterius yang membuat seluruh kota gempar.",
     "koleksi": "Dunia Animasi"
+  },
+  {
+    "judul": "Avatar",
+    "tahun": 2009,
+    "jenis": "Film",
+    "rating": 4.5,
+    "ditonton": "2026-12-23",
+    "ulasan": "Pandora bikin betah. Ceritanya mudah ditebak, tapi dunianya begitu hidup sampai saya tidak keberatan.",
+    "poster": "posters/avatar.jpg",
+    "warna": "#12627f",
+    "genre": "Fiksi ilmiah",
+    "sinopsis": "Seorang mantan marinir masuk ke dunia Pandora lewat tubuh avatar, lalu harus memilih pihak.",
+    "koleksi": "Saga Avatar"
+  },
+  {
+    "judul": "Avatar: The Way of Water",
+    "tahun": 2022,
+    "jenis": "Film",
+    "rating": 4,
+    "ditonton": "2026-12-23",
+    "ulasan": "Lautnya memukau dan kisah keluarga Sully memberi emosi lebih. Durasinya panjang, tapi mata terus dimanjakan.",
+    "poster": "posters/avatar-the-way-of-water.jpg",
+    "warna": "#0b6e6a",
+    "genre": "Fiksi ilmiah",
+    "sinopsis": "Keluarga Sully mengungsi ke klan laut saat ancaman lama kembali.",
+    "koleksi": "Saga Avatar"
+  },
+  {
+    "judul": "Avatar: Fire and Ash",
+    "tahun": 2025,
+    "jenis": "Film",
+    "rating": 4,
+    "ditonton": "2026-12-23",
+    "ulasan": "Visualnya tetap megah, dan klan api memberi ancaman yang terasa berbeda. Konflik keluarga Sully jadi lebih gelap.",
+    "poster": "posters/avatar-fire-and-ash.jpg",
+    "warna": "#a8431c",
+    "genre": "Fiksi ilmiah",
+    "sinopsis": "Masih berduka, keluarga Sully berhadapan dengan Suku Abu, klan Na'vi yang agresif.",
+    "koleksi": "Saga Avatar"
   }
 ]
