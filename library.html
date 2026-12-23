@@ -83,6 +83,18 @@ dialog[open]{animation:muncul .3s ease-out}
   #detail h1{font-size:1.7rem}
 }
 </style>
+<style>
+#detail{background:color-mix(in srgb,var(--a) 18%,#17101f);overflow:hidden;border-radius:14px}
+#detail[open]{grid-template-columns:42% 58%;grid-template-rows:100%;height:min(calc(min(960px,94vw) * .63),92vh)}
+#detail .sampul{position:static;width:100%;height:100%;max-height:none;min-height:0;object-fit:cover;object-position:top;align-self:stretch;mask-image:linear-gradient(90deg,#000 72%,transparent)}
+#detail .info{min-height:0;overflow-y:auto}
+@media(max-width:640px){
+  #detail{overflow:auto}
+  #detail[open]{display:block;height:auto}
+  #detail .sampul{width:100%;height:auto;margin:0;border-radius:0;mask-image:linear-gradient(#000 72%,transparent)}
+  #detail .info{overflow:visible;margin-top:-48px;position:relative}
+}
+</style>
 </head>
 <body>
 <header><a href="index.html" style="color:var(--a);text-decoration:none;font-weight:800;white-space:nowrap">← Beranda</a><input id="cari" type="search" placeholder="Cari film" aria-label="Cari film"></header>
