@@ -8,7 +8,8 @@
     "poster": "posters/iron-man-3.jpg",
     "warna": "#b3261e",
     "genre": "Aksi",
-    "sinopsis": "Setelah hidupnya diguncang serangan Mandarin, Tony Stark harus bangkit dengan mengandalkan kecerdikannya."
+    "sinopsis": "Setelah hidupnya diguncang serangan Mandarin, Tony Stark harus bangkit dengan mengandalkan kecerdikannya.",
+    "koleksi": "Marvel Cinematic Universe"
   },
   {
     "judul": "Avatar",
@@ -19,7 +20,8 @@
     "poster": "posters/avatar.jpg",
     "warna": "#12627f",
     "genre": "Fiksi ilmiah",
-    "sinopsis": "Seorang mantan marinir masuk ke dunia Pandora lewat tubuh avatar, lalu harus memilih pihak."
+    "sinopsis": "Seorang mantan marinir masuk ke dunia Pandora lewat tubuh avatar, lalu harus memilih pihak.",
+    "koleksi": "Avatar"
   },
   {
     "judul": "Avatar: The Way of Water",
@@ -30,7 +32,8 @@
     "poster": "posters/avatar-the-way-of-water.jpg",
     "warna": "#0b6e6a",
     "genre": "Fiksi ilmiah",
-    "sinopsis": "Keluarga Sully mengungsi ke klan laut saat ancaman lama kembali."
+    "sinopsis": "Keluarga Sully mengungsi ke klan laut saat ancaman lama kembali.",
+    "koleksi": "Avatar"
   },
   {
     "judul": "Laskar Pelangi",

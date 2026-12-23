@@ -71,13 +71,28 @@ function banner(node, f, ...tambahan) {
   if (f.latar || f.poster) node.prepend(gambar(f.latar || f.poster));
 }
 
+const namaRak = () => [...new Set(films.map(f => f.koleksi).filter(Boolean))].sort();
+
+function lihatKoleksi(nama) {
+  $('#detail').close();
+  $('#cari').value = '';
+  $('#cari').oninput();
+  [...document.querySelectorAll('h2')].find(h => h.textContent === nama)?.scrollIntoView({behavior:'smooth'});
+}
+
 function buka(f) {
   const atas = el('div', 'banner');
   banner(atas, f);
   aksen($('#detail'), f);
   const tutup = el('button', '', 'Tutup');
   tutup.onclick = () => $('#detail').close();
-  $('#detail').replaceChildren(atas, el('div', 'info',
+  const koleksi = [];
+  if (f.koleksi) {
+    const b = el('button', '', f.koleksi);
+    b.onclick = () => lihatKoleksi(f.koleksi);
+    koleksi.push(el('h3', '', 'Koleksi'), el('p', '', b));
+  }
+  $('#detail').replaceChildren(atas, el('div', 'info', ...koleksi,
     el('h3', '', 'Sinopsis'), el('p', '', f.sinopsis || 'Belum ada sinopsis.'),
     el('h3', '', 'Review saya'), el('p', '', f.ulasan || 'Belum ada review.'),
     el('h3', '', 'Ditonton'), el('p', '', tanggal(f.ditonton)), el('p', '', tutup)));
@@ -105,6 +120,7 @@ function tampilkan() {
   } else {
     $('#daftar').replaceChildren(
       ...rak('Terakhir ditonton', baru),
+      ...namaRak().flatMap(n => rak(n, films.filter(f => f.koleksi === n).sort((a, b) => a.tahun - b.tahun))),
       ...rak('Rating tertinggi', [...films].sort((a, b) => b.rating - a.rating)),
       ...rak('Semua film', [...films].sort((a, b) => a.judul.localeCompare(b.judul)), 'semua'));
   }
