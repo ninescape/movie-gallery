@@ -36,6 +36,12 @@ body{background:var(--latar)}
 .dinding div{aspect-ratio:2/3;background:center/cover}
 .tirai{position:fixed;inset:0;z-index:-1;background:radial-gradient(70% 70% at 50% 45%,#10141df2,#10141da6)}
 </style>
+<style>
+.dinding{inset:0;display:block;filter:none}
+.rel{display:flex;height:100%;transition:transform 1.2s ease-in-out}
+.rel div{flex:0 0 100%;aspect-ratio:auto;height:100%;background:center 25%/cover;filter:blur(7px) brightness(.55);transform:scale(1.06);clip-path:inset(3%)}
+.tirai{background:radial-gradient(70% 70% at 50% 45%,#10141dd9,#10141d73)}
+</style>
 </head>
 <body>
 <div class="dinding" id="dinding" aria-hidden="true"></div><div class="tirai" aria-hidden="true"></div>
@@ -61,21 +67,30 @@ body{background:var(--latar)}
 fetch('films.json', {cache: 'no-cache'})
   .then(r => r.json())
   .then(films => {
-    const petak = films.map(f => new Promise(ok => {
-      const i = new Image();
-      i.onload = () => ok(f.poster);
-      i.onerror = () => ok(null);
-      i.src = f.poster;
-    }));
-    Promise.all(petak).then(daftar => {
-      const ada = daftar.filter(Boolean);
-      for (let n = 0; ada.length && n < 90; n++) {
-        const d = document.createElement('div');
-        const baris = Math.floor(n / ada.length);
-        d.style.backgroundImage = `url("${ada[(n + baris) % ada.length]}")`;
-        document.getElementById('dinding').append(d);
+    const dinding = document.getElementById('dinding');
+    const rel = document.createElement('div');
+    rel.className = 'rel';
+    const petak = f => {
+      const d = document.createElement('div');
+      d.style.backgroundImage = `url("${f.poster}")`;
+      return d;
+    };
+    rel.append(...films.map(petak));
+    dinding.replaceChildren(rel);
+    if (films.length < 2 || matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+    rel.append(petak(films[0]));
+    let i = 0;
+    setInterval(() => {
+      if (document.hidden) return;
+      if (i === films.length) {
+        i = 0;
+        rel.style.transition = 'none';
+        rel.style.transform = 'none';
+        rel.offsetWidth;
+        rel.style.transition = '';
       }
-    });
+      rel.style.transform = `translateX(-${++i * 100}%)`;
+    }, 5000);
   });
 </script>
 </body>
