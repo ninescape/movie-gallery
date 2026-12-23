@@ -82,5 +82,17 @@
     "genre": "Aksi",
     "sinopsis": "Para pahlawan harus belajar bekerja sama untuk menghentikan Loki dan pasukannya.",
     "koleksi": "Marvel Cinematic Universe"
+  },
+  {
+    "judul": "Thor: The Dark World",
+    "tahun": 2013,
+    "rating": 3.5,
+    "ditonton": "2026-12-23",
+    "ulasan": "Musuh utamanya kurang membekas, tapi interaksi Thor dan Loki membuat filmnya tetap enak diikuti.",
+    "poster": "posters/thor-the-dark-world.jpg",
+    "warna": "#2b6472",
+    "genre": "Aksi",
+    "sinopsis": "Thor harus menghadapi Malekith, yang ingin menenggelamkan semesta dalam kegelapan.",
+    "koleksi": "Marvel Cinematic Universe"
   }
 ]
