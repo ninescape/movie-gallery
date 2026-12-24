@@ -5,7 +5,7 @@ body>#tema{position:fixed;top:28px;right:28px;z-index:3}
 /* beranda */
 .beranda{--gading:var(--teks)}
 :root[data-tema=terang] .beranda{--redup:#5d4c3c;background:var(--latar)}
-:root[data-tema=terang] .beranda .tirai{background:radial-gradient(ellipse 70% 28% at 50% 46%,#f3ecdcd9 50%,#f3ecdc80 75%,transparent)}
+:root[data-tema=terang] .beranda .tirai{background:none}
 :root[data-tema=terang] .beranda .rel div::before{filter:blur(2px);opacity:1}
 :root[data-tema=terang] .beranda .sosial{color:var(--redup)}
 /* library */
@@ -17,3 +17,9 @@ body>#tema{position:fixed;top:28px;right:28px;z-index:3}
 .library .titik button:not([aria-current=true]){background:color-mix(in srgb,var(--teks) 35%,transparent)}
 .beranda h1,.beranda section p{text-shadow:0 1px 12px var(--latar)}
 :root[data-tema=terang] .beranda a:not(.utama):not(:hover){background:#f3ecdce6}
+/* garis tepi huruf di mode terang */
+.beranda h1,.beranda h2,.beranda p{text-shadow:none}
+:root[data-tema=terang] .beranda :is(h1,h2,p){-webkit-text-stroke:5px #f3ecdc;paint-order:stroke fill}
+:root[data-tema=terang] .beranda h1{-webkit-text-stroke-width:8px}
+:root[data-tema=terang] .beranda p{color:#2b1d13;font-weight:400}
+:root[data-tema=gelap] .beranda :is(h1,p){text-shadow:0 1px 12px var(--latar)}
