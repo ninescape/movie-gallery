@@ -5,7 +5,7 @@ body>#tema{position:fixed;top:28px;right:28px;z-index:3}
 /* beranda */
 .beranda{--gading:var(--teks)}
 :root[data-tema=terang] .beranda{--redup:#5d4c3c;background:var(--latar)}
-:root[data-tema=terang] .beranda .tirai{background:radial-gradient(ellipse 85% 42% at 50% 46%,#f3ecdce6 35%,#f3ecdc99 65%,transparent)}
+:root[data-tema=terang] .beranda .tirai{background:radial-gradient(ellipse 70% 28% at 50% 46%,#f3ecdcd9 50%,#f3ecdc80 75%,transparent)}
 :root[data-tema=terang] .beranda .rel div::before{filter:blur(2px);opacity:1}
 :root[data-tema=terang] .beranda .sosial{color:var(--redup)}
 /* library */
