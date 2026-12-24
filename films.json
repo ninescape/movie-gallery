@@ -266,5 +266,17 @@
     "sinopsis": "Mahasiswa Ken Kaneki berubah menjadi setengah ghoul setelah sebuah serangan. Ia harus bertahan di antara dunia manusia dan dunia pemakan manusia.",
     "koleksi": "Layar Anime",
     "skor": 7.7
+  },
+  {
+    "judul": "Drawing Closer",
+    "tahun": 2024,
+    "jenis": "Film",
+    "ditonton": "2026-12-24",
+    "poster": "posters/drawing-closer.jpg",
+    "warna": "#3f5fa8",
+    "genre": "Drama, romansa",
+    "sinopsis": "Akito, remaja yang divonis hanya punya waktu setahun, menemukan arti hidup baru saat bertemu Haruna, gadis yang sisa hidupnya tinggal enam bulan. Ia berusaha mengisi hari-hari Haruna dengan kebahagiaan.",
+    "koleksi": "Layar Jepang",
+    "skor": 7.7
   }
 ]
