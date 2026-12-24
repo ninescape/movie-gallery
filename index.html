@@ -48,6 +48,11 @@ body{background:var(--latar)}
 /* tinggi latar tetap walau bilah alamat HP muncul atau hilang */
 .dinding,.tirai{bottom:auto;height:100vh;height:100lvh}
 </style>
+<style>
+/* poster utuh di tengah, sisa layar diisi versi buramnya */
+.dinding .rel div::before{filter:blur(20px) brightness(.35)}
+.dinding .rel div::after{content:"";position:absolute;inset:0;background:var(--g) center/contain no-repeat;filter:brightness(.6) blur(1px)}
+</style>
 </head>
 <body>
 <div class="dinding" id="dinding" aria-hidden="true"></div><div class="tirai" aria-hidden="true"></div>
