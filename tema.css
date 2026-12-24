@@ -5,8 +5,8 @@ body>#tema{position:fixed;top:28px;right:28px;z-index:3}
 /* beranda */
 .beranda{--gading:var(--teks)}
 :root[data-tema=terang] .beranda{--redup:#5d4c3c;background:var(--latar)}
-:root[data-tema=terang] .beranda .tirai{background:radial-gradient(70% 70% at 50% 45%,#f3ecdcc4,#f3ecdc33)}
-:root[data-tema=terang] .beranda .rel div::before{filter:blur(5px);opacity:.85}
+:root[data-tema=terang] .beranda .tirai{background:radial-gradient(ellipse 85% 42% at 50% 46%,#f3ecdce6 35%,#f3ecdc99 65%,transparent)}
+:root[data-tema=terang] .beranda .rel div::before{filter:blur(2px);opacity:1}
 :root[data-tema=terang] .beranda .sosial{color:var(--redup)}
 /* library */
 .library{font-family:Jost,system-ui,sans-serif}
@@ -16,3 +16,4 @@ body>#tema{position:fixed;top:28px;right:28px;z-index:3}
 .library .slide::before{filter:blur(18px) brightness(var(--terang));opacity:var(--tampak)}
 .library .titik button:not([aria-current=true]){background:color-mix(in srgb,var(--teks) 35%,transparent)}
 .beranda h1,.beranda section p{text-shadow:0 1px 12px var(--latar)}
+:root[data-tema=terang] .beranda a:not(.utama):not(:hover){background:#f3ecdce6}
