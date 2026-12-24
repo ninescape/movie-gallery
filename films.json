@@ -302,5 +302,17 @@
     "sinopsis": "A Cheng, penagih utang berperangai kasar tetapi berhati lembut, jatuh cinta pada Hao Ting yang terlilit utang. Ia mendekatinya dengan cara yang canggung dan berusaha mengubah hidup demi cintanya.",
     "koleksi": "Jelajah Asia",
     "skor": 7.1
+  },
+  {
+    "judul": "Captain America: The Winter Soldier",
+    "tahun": 2014,
+    "jenis": "Film",
+    "ditonton": "2026-12-24",
+    "poster": "posters/captain-america-the-winter-soldier.jpg",
+    "warna": "#4a6478",
+    "genre": "Aksi",
+    "sinopsis": "Steve Rogers, yang masih beradaptasi dengan dunia modern, mendapati S.H.I.E.L.D. disusupi musuh lama. Bersama Black Widow dan Falcon, ia menghadapi pembunuh misterius berjuluk Winter Soldier.",
+    "koleksi": "Marvel Cinematic Universe",
+    "skor": 7.7
   }
 ]
