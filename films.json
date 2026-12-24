@@ -194,5 +194,77 @@
     "sinopsis": "Park Chang-ho, pengacara yang jarang menang, tiba-tiba dituduh sebagai penipu ulung berjuluk Big Mouse dan dipenjara. Demi bertahan dan melindungi keluarganya, ia bersama istrinya membongkar konspirasi orang-orang berkuasa.",
     "koleksi": "Layar Korea",
     "skor": 7.8
+  },
+  {
+    "judul": "Attack on Titan",
+    "tahun": 2013,
+    "jenis": "Serial",
+    "ditonton": "2026-12-24",
+    "poster": "posters/attack-on-titan.jpg",
+    "warna": "#a8431c",
+    "genre": "Aksi, fantasi",
+    "sinopsis": "Umat manusia bertahan di balik tembok raksasa dari serangan para Titan. Setelah tembok jebol dan kampung halamannya hancur, Eren Yeager bersumpah membasmi mereka.",
+    "koleksi": "Layar Anime",
+    "skor": 9.1
+  },
+  {
+    "judul": "Death Note",
+    "tahun": 2006,
+    "jenis": "Serial",
+    "ditonton": "2026-12-24",
+    "poster": "posters/death-note.jpg",
+    "warna": "#2a6f8f",
+    "genre": "Thriller, supranatural (37 episode)",
+    "sinopsis": "Siswa jenius Light Yagami menemukan buku yang bisa membunuh orang lewat tulisan namanya. Aksinya sebagai Kira membuat detektif misterius L turun tangan.",
+    "koleksi": "Layar Anime",
+    "skor": 8.9
+  },
+  {
+    "judul": "Haikyu!!",
+    "tahun": 2014,
+    "jenis": "Serial",
+    "ditonton": "2026-12-24",
+    "poster": "posters/haikyu.jpg",
+    "warna": "#d9701a",
+    "genre": "Olahraga, komedi",
+    "sinopsis": "Shoyo Hinata bertubuh pendek tetapi bertekad menjadi bintang voli. Di SMA Karasuno, ia harus satu tim dengan Kageyama, mantan rivalnya.",
+    "koleksi": "Layar Anime",
+    "skor": 8.7
+  },
+  {
+    "judul": "Black Clover",
+    "tahun": 2017,
+    "jenis": "Serial",
+    "ditonton": "2026-12-24",
+    "poster": "posters/black-clover.jpg",
+    "warna": "#8f1f1f",
+    "genre": "Aksi, fantasi",
+    "sinopsis": "Asta, anak yatim tanpa sihir, bermimpi menjadi Kaisar Sihir. Bersama pasukan Banteng Hitam, ia bersaing sehat dengan sahabatnya, Yuno.",
+    "koleksi": "Layar Anime",
+    "skor": 8.2
+  },
+  {
+    "judul": "Tokyo Revengers",
+    "tahun": 2021,
+    "jenis": "Serial",
+    "ditonton": "2026-12-24",
+    "poster": "posters/tokyo-revengers.jpg",
+    "warna": "#c8321a",
+    "genre": "Aksi, perjalanan waktu",
+    "sinopsis": "Takemichi Hanagaki mendapati dirinya bisa kembali ke masa SMP. Ia menyusup ke geng Tokyo Manji demi menyelamatkan mantan pacarnya.",
+    "koleksi": "Layar Anime",
+    "skor": 7.7
+  },
+  {
+    "judul": "Tokyo Ghoul",
+    "tahun": 2014,
+    "jenis": "Serial",
+    "ditonton": "2026-12-24",
+    "poster": "posters/tokyo-ghoul.jpg",
+    "warna": "#6b2a3a",
+    "genre": "Horor, aksi",
+    "sinopsis": "Mahasiswa Ken Kaneki berubah menjadi setengah ghoul setelah sebuah serangan. Ia harus bertahan di antara dunia manusia dan dunia pemakan manusia.",
+    "koleksi": "Layar Anime",
+    "skor": 7.7
   }
 ]
