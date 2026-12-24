@@ -2,175 +2,161 @@
   {
     "judul": "Iron Man 3",
     "tahun": 2013,
-    "rating": 4,
     "ditonton": "2026-12-23",
-    "ulasan": "Tony Stark justru paling menarik saat tanpa zirahnya. Aksinya seru, humornya pas, walau kejutan ceritanya bisa bikin pro-kontra.",
     "poster": "posters/iron-man-3.jpg",
     "warna": "#b3261e",
     "genre": "Aksi",
-    "sinopsis": "Setelah hidupnya diguncang serangan Mandarin, Tony Stark harus bangkit dengan mengandalkan kecerdikannya.",
-    "koleksi": "Marvel Cinematic Universe"
+    "sinopsis": "Hidup Tony Stark diguncang serangan teroris bernama Mandarin. Kehilangan rumah dan andalannya, ia harus bangkit dengan kecerdikannya sendiri.",
+    "koleksi": "Marvel Cinematic Universe",
+    "skor": 7.1
   },
   {
     "judul": "Iron Man",
     "tahun": 2008,
-    "rating": 4.5,
     "ditonton": "2026-12-23",
-    "ulasan": "Awal yang solid. Proses Tony Stark merakit zirah pertamanya masih jadi bagian favorit, penuh percaya diri dan humor.",
     "poster": "posters/iron-man.jpg",
     "warna": "#a51d1d",
     "genre": "Aksi",
-    "sinopsis": "Setelah disandera, Tony Stark merakit zirah untuk kabur dan mengubah arah hidupnya.",
-    "koleksi": "Marvel Cinematic Universe"
+    "sinopsis": "Tony Stark, pengusaha senjata yang jenius, disandera dan terluka parah. Ia merakit zirah untuk kabur, lalu memakai teknologi itu untuk menebus dampak senjata buatannya.",
+    "koleksi": "Marvel Cinematic Universe",
+    "skor": 7.9
   },
   {
     "judul": "Thor",
     "tahun": 2011,
-    "rating": 3.5,
     "ditonton": "2026-12-23",
-    "ulasan": "Perjalanan Thor belajar rendah hati enak diikuti, dan Loki mencuri perhatian sebagai sosok yang rumit.",
     "poster": "posters/thor.jpg",
     "warna": "#8e1b22",
     "genre": "Aksi",
-    "sinopsis": "Thor yang angkuh diusir ke Bumi dan harus membuktikan dirinya layak.",
-    "koleksi": "Marvel Cinematic Universe"
+    "sinopsis": "Thor yang angkuh diusir ayahnya dari Asgard ke Bumi tanpa kekuatannya. Ia harus belajar rendah hati ketika Loki mengincar takhta.",
+    "koleksi": "Marvel Cinematic Universe",
+    "skor": 7.0
   },
   {
     "judul": "Captain America: The First Avenger",
     "tahun": 2011,
-    "rating": 4,
     "ditonton": "2026-12-23",
-    "ulasan": "Nuansa Perang Dunia II-nya enak dinikmati. Steve Rogers mudah disukai karena hatinya sudah pahlawan sebelum badannya.",
     "poster": "posters/captain-america-the-first-avenger.jpg",
     "warna": "#1f4e96",
     "genre": "Aksi",
-    "sinopsis": "Steve Rogers, pemuda bertubuh lemah, menjadi prajurit super untuk melawan Hydra.",
-    "koleksi": "Marvel Cinematic Universe"
+    "sinopsis": "Steve Rogers yang bertubuh lemah ditolak militer, lalu terpilih dalam eksperimen prajurit super. Sebagai Captain America, ia memimpin perlawanan terhadap Hydra.",
+    "koleksi": "Marvel Cinematic Universe",
+    "skor": 6.9
   },
   {
     "judul": "The Incredible Hulk",
     "tahun": 2008,
-    "rating": 3.5,
     "ditonton": "2026-12-23",
-    "ulasan": "Lebih muram dibanding film MCU lain. Ketegangan Bruce menahan amarahnya menarik, dan aksi Hulk-nya terasa bertenaga.",
     "poster": "posters/the-incredible-hulk.jpg",
     "warna": "#3f6b2f",
     "genre": "Aksi",
-    "sinopsis": "Bruce Banner hidup dalam pelarian sambil mencari cara menghilangkan sosok Hulk dari dirinya.",
-    "koleksi": "Marvel Cinematic Universe"
+    "sinopsis": "Bruce Banner hidup dalam pelarian sambil mencari penawar bagi sosok Hulk di dalam dirinya. Militer terus memburunya, dan muncul lawan yang tak kalah buas.",
+    "koleksi": "Marvel Cinematic Universe",
+    "skor": 6.6
   },
   {
     "judul": "Iron Man 2",
     "tahun": 2010,
-    "rating": 3.5,
     "ditonton": "2026-12-23",
-    "ulasan": "Tetap menghibur dengan gaya Tony Stark yang khas. Ceritanya agak penuh, tapi aksi di sirkuit balapnya berkesan.",
     "poster": "posters/iron-man-2.jpg",
     "warna": "#b4531a",
     "genre": "Aksi",
-    "sinopsis": "Identitasnya sudah terbongkar, Tony Stark menghadapi tekanan pemerintah, kesehatannya sendiri, dan musuh baru.",
-    "koleksi": "Marvel Cinematic Universe"
+    "sinopsis": "Setelah identitasnya terbongkar, Tony Stark ditekan pemerintah untuk menyerahkan teknologinya. Kesehatannya memburuk, sementara musuh baru datang membawa dendam lama.",
+    "koleksi": "Marvel Cinematic Universe",
+    "skor": 6.9
   },
   {
     "judul": "The Avengers",
     "tahun": 2012,
-    "rating": 4.5,
     "ditonton": "2026-12-23",
-    "ulasan": "Puas melihat para pahlawan akhirnya satu layar. Cekcok mereka sama serunya dengan pertempuran di New York.",
     "poster": "posters/the-avengers.jpg",
     "warna": "#14606e",
     "genre": "Aksi",
-    "sinopsis": "Para pahlawan harus belajar bekerja sama untuk menghentikan Loki dan pasukannya.",
-    "koleksi": "Marvel Cinematic Universe"
+    "sinopsis": "Loki datang merebut sumber energi dahsyat dan mengancam Bumi dengan pasukan asing. Nick Fury mengumpulkan para pahlawan yang harus belajar bekerja sama.",
+    "koleksi": "Marvel Cinematic Universe",
+    "skor": 8.0
   },
   {
     "judul": "Thor: The Dark World",
     "tahun": 2013,
-    "rating": 3.5,
     "ditonton": "2026-12-23",
-    "ulasan": "Musuh utamanya kurang membekas, tapi interaksi Thor dan Loki membuat filmnya tetap enak diikuti.",
     "poster": "posters/thor-the-dark-world.jpg",
     "warna": "#2b6472",
     "genre": "Aksi",
-    "sinopsis": "Thor harus menghadapi Malekith, yang ingin menenggelamkan semesta dalam kegelapan.",
-    "koleksi": "Marvel Cinematic Universe"
+    "sinopsis": "Malekith bangkit untuk menenggelamkan semesta dalam kegelapan. Demi menyelamatkan Jane Foster dan Sembilan Alam, Thor terpaksa bekerja sama dengan Loki.",
+    "koleksi": "Marvel Cinematic Universe",
+    "skor": 6.8
   },
   {
     "judul": "Stealing Raden Saleh",
     "tahun": 2022,
     "jenis": "Film",
-    "rating": 4,
     "ditonton": "2026-12-23",
-    "ulasan": "Film perampokan lokal yang seru. Penyusunan rencananya bikin penasaran dan kekompakan timnya asyik diikuti.",
     "poster": "posters/stealing-raden-saleh.jpg",
     "warna": "#8a6d2f",
     "genre": "Aksi, perampokan",
-    "sinopsis": "Sekelompok anak muda merencanakan pencurian lukisan Raden Saleh yang dijaga di Istana Negara.",
-    "koleksi": "Sinema Indonesia"
+    "sinopsis": "Piko, mahasiswa yang piawai memalsukan lukisan, terdesak keadaan ayahnya. Bersama timnya, ia merencanakan pencurian lukisan Raden Saleh di Istana Negara.",
+    "koleksi": "Sinema Indonesia",
+    "skor": 7.3
   },
   {
     "judul": "Zootopia",
     "tahun": 2016,
     "jenis": "Film",
-    "rating": 4.5,
     "ditonton": "2026-12-23",
-    "ulasan": "Lucu, hangat, dan pesannya kena tanpa terasa menggurui. Duet Judy dan Nick jadi daya tarik utamanya.",
     "poster": "posters/zootopia.jpg",
     "warna": "#2f7d5b",
     "genre": "Animasi",
-    "sinopsis": "Judy Hopps, kelinci yang baru jadi polisi, bekerja sama dengan rubah cerdik Nick Wilde untuk memecahkan kasus hilangnya warga kota.",
-    "koleksi": "Dunia Animasi"
+    "sinopsis": "Judy Hopps, kelinci pertama yang menjadi polisi di kota para hewan, ingin membuktikan kemampuannya. Ia menggandeng rubah cerdik Nick Wilde untuk memecahkan kasus warga yang hilang.",
+    "koleksi": "Dunia Animasi",
+    "skor": 8.0
   },
   {
     "judul": "Zootopia 2",
     "tahun": 2025,
     "jenis": "Film",
-    "rating": 4,
     "ditonton": "2026-12-23",
-    "ulasan": "Seru bertemu Judy dan Nick lagi. Petualangannya ramai, dan dinamika mereka sebagai rekan kerja tetap menyenangkan.",
     "poster": "posters/zootopia-2.jpg",
     "warna": "#2a6fb0",
     "genre": "Animasi",
-    "sinopsis": "Judy dan Nick menelusuri jejak seekor ular misterius yang membuat seluruh kota gempar.",
-    "koleksi": "Dunia Animasi"
+    "sinopsis": "Judy dan Nick, kini rekan resmi, mengejar ular misterius yang menggemparkan kota. Penyamaran mereka membawa ke sudut Zootopia yang belum dikenal dan menguji kekompakan keduanya.",
+    "koleksi": "Dunia Animasi",
+    "skor": 7.4
   },
   {
     "judul": "Avatar",
     "tahun": 2009,
     "jenis": "Film",
-    "rating": 4.5,
     "ditonton": "2026-12-23",
-    "ulasan": "Pandora bikin betah. Ceritanya mudah ditebak, tapi dunianya begitu hidup sampai saya tidak keberatan.",
     "poster": "posters/avatar.jpg",
     "warna": "#12627f",
     "genre": "Fiksi ilmiah",
-    "sinopsis": "Seorang mantan marinir masuk ke dunia Pandora lewat tubuh avatar, lalu harus memilih pihak.",
-    "koleksi": "Saga Avatar"
+    "sinopsis": "Jake Sully, mantan marinir yang lumpuh, menjelajahi Pandora lewat tubuh avatar. Saat mengenal bangsa Na'vi, ia harus memilih antara perintah dan rumah barunya.",
+    "koleksi": "Saga Avatar",
+    "skor": 7.9
   },
   {
     "judul": "Avatar: The Way of Water",
     "tahun": 2022,
     "jenis": "Film",
-    "rating": 4,
     "ditonton": "2026-12-23",
-    "ulasan": "Lautnya memukau dan kisah keluarga Sully memberi emosi lebih. Durasinya panjang, tapi mata terus dimanjakan.",
     "poster": "posters/avatar-the-way-of-water-2.jpg",
     "warna": "#0b6e6a",
     "genre": "Fiksi ilmiah",
-    "sinopsis": "Keluarga Sully mengungsi ke klan laut saat ancaman lama kembali.",
-    "koleksi": "Saga Avatar"
+    "sinopsis": "Keluarga Sully meninggalkan hutan ketika ancaman lama kembali. Mereka berlindung pada klan laut dan belajar hidup menurut cara air.",
+    "koleksi": "Saga Avatar",
+    "skor": 7.5
   },
   {
     "judul": "Avatar: Fire and Ash",
     "tahun": 2025,
     "jenis": "Film",
-    "rating": 4,
     "ditonton": "2026-12-23",
-    "ulasan": "Visualnya tetap megah, dan klan api memberi ancaman yang terasa berbeda. Konflik keluarga Sully jadi lebih gelap.",
     "poster": "posters/avatar-fire-and-ash-2.jpg",
     "warna": "#a8431c",
     "genre": "Fiksi ilmiah",
-    "sinopsis": "Masih berduka, keluarga Sully berhadapan dengan Suku Abu, klan Na'vi yang agresif.",
-    "koleksi": "Saga Avatar"
+    "sinopsis": "Masih berduka, keluarga Sully berhadapan dengan Suku Abu, klan Na'vi agresif pimpinan Varang. Konflik di Pandora pun makin meluas.",
+    "koleksi": "Saga Avatar",
+    "skor": 7.4
   }
 ]

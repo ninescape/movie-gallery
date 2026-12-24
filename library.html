@@ -129,7 +129,7 @@ const gambar = src => {
 };
 const bintang = r => '★'.repeat(Math.floor(r)) + (r % 1 ? '½' : '');
 const tanggal = d => new Date(d + 'T00:00').toLocaleDateString('id-ID', {day:'numeric', month:'long', year:'numeric'});
-const meta = f => el('p', '', el('span', 'bintang', bintang(f.rating)), `  ${f.tahun} · ${f.jenis || 'Film'} · ${f.genre || ''}`);
+const meta = f => el('p', '', el('span', 'bintang', f.skor ? `★ ${f.skor.toFixed(1).replace('.', ',')}/10 IMDb` : ''), `  ${f.tahun} · ${f.jenis || 'Film'} · ${f.genre || ''}`);
 
 function banner(node, f, ...tambahan) {
   node.style.setProperty('--w', f.warna || '#333a4d');
@@ -161,8 +161,7 @@ function buka(f) {
   }
   $('#detail').replaceChildren(atas, el('div', 'info', el('h1', '', f.judul), meta(f), ...koleksi,
     el('h3', '', 'Sinopsis'), el('p', '', f.sinopsis || 'Belum ada sinopsis.'),
-    el('h3', '', 'Review saya'), el('p', '', f.ulasan || 'Belum ada review.'),
-    el('h3', '', 'Ditonton'), el('p', '', tanggal(f.ditonton)), el('p', '', tutup)));
+        el('h3', '', 'Ditonton'), el('p', '', tanggal(f.ditonton)), el('p', '', tutup)));
   $('#detail').showModal();
 }
 
@@ -203,7 +202,7 @@ function rak(judul, isi, cls = '') {
 function geserBanner() {
   const daftar = [...films].sort((a, b) => a.tahun - b.tahun);
   const lintasan = el('div', 'lintasan', ...daftar.map(f => {
-    const b = el('button', '', 'Lihat review');
+    const b = el('button', '', 'Lihat detail');
     b.onclick = () => buka(f);
     const s = el('div', 'slide', gambar(f.poster), el('div', '', el('h1', '', f.judul), meta(f), b));
     s.style.setProperty('--g', `url("${f.poster}")`);
