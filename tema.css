@@ -15,3 +15,7 @@ body>#tema{position:fixed;top:28px;right:28px;z-index:3}
 .library header input{margin-left:auto;background:var(--panel);color:var(--teks);border-color:var(--emas);min-width:0}
 .library .slide::before{filter:blur(18px) brightness(var(--terang));opacity:var(--tampak)}
 .library .titik button:not([aria-current=true]){background:color-mix(in srgb,var(--teks) 35%,transparent)}
+/* latar beranda lebih terlihat di mode gelap */
+:root[data-tema=gelap] .beranda .tirai{background:radial-gradient(65% 60% at 50% 45%,#10141dbf,#10141d40)}
+:root[data-tema=gelap] .beranda .rel div::before{filter:blur(5px) brightness(.8)}
+.beranda h1,.beranda section p{text-shadow:0 1px 12px var(--latar)}
